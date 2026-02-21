@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>URL Shortener Microservice</title>
+  <link rel="stylesheet" href="/public/style.css"/>
+</head>
+<body>
+  <main>
+    <h1>URL Shortener Microservice</h1>
+    <p>POST a URL to <code>/api/shorturl</code> and get back JSON with <code>original_url</code> and <code>short_url</code>.</p>
+    <p>Then visit <code>/api/shorturl/&lt;short_url&gt;</code> to be redirected.</p>
+
+    <h3>Try it</h3>
+    <form action="/api/shorturl" method="POST">
+      <label for="url_input">URL:</label>
+      <input id="url_input" type="text" name="url" placeholder="https://freeCodeCamp.org" required />
+      <button type="submit">Shorten</button>
+      <small>Valid formats: <code>http://www.example.com</code> or <code>https://www.example.com</code></small>
+    </form>
+
+    <h3>Test endpoint</h3>
+    <p><a href="/api/hello">/api/hello</a></p>
+  </main>
+</body>
+</html>
